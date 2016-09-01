@@ -16,7 +16,7 @@ This class inherits from the Message and Attribute classes.
 
 # Examples
 
-* Create a signed message
+* [Create a signed message](https://github.com/cose-wg/COSE-JAVA/wiki/Sign-Message-Example)
 * Validate a signed message
 * Create a signed message with three signatures
 * Validate a signed message w/ multiple signers
