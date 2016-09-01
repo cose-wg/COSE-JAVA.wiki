@@ -11,4 +11,4 @@ These top level messages are:
 * MAC0Message - Implements a class that allows for the creating a message with a MAC value using a single pre-shared binary key.
 * MACMessage - Implements a class that allows for the creation of a message with a MAC value with one or more recipients.
 * Sign1Message - Implements a class that allows for the creation of a message with a single signer using a known key pair
-* SignMessage - Implements a class that allows for the creation of a message with one or more signers.
+* [SignMessage](https://github.com/cose-wg/COSE-JAVA/wiki/class-SignMessage) - Implements a class that allows for the creation of a message with one or more signers.
